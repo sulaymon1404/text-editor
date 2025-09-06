@@ -1,0 +1,30 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background: #f7f7f7;
+}
+
+#toolbar {
+    margin-bottom: 10px;
+}
+
+.toolbar-button {
+    padding: 6px 10px;
+    margin-right: 5px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.toolbar-button:hover {
+    background: #eee;
+}
+
+.editor {
+    min-height: 200px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: white;
+    border-radius: 4px;
+}
